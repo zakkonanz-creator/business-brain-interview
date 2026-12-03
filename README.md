@@ -23,6 +23,8 @@ Two prompts that get what's in a business owner's head into Notion, so Claude (a
 
 ## The Notion template
 
+**Fastest way:** open the [Business Brain Template](https://snowy-repair-13f.notion.site/Business-Brain-Template-42bb9d16214b818fba7ad3e7ae6daa42) and click **Duplicate** (top right) to copy it into your Notion. Then rename the top page to "Business Brain".
+
 [`notion-template/`](notion-template/) is the full Business Brain as markdown: 39 pages plus 5 small databases, with every callout, heading and "What goes here" line. [`MANIFEST.md`](notion-template/MANIFEST.md) lists the tree. Use it to see the structure without Notion, or build the full template in your Notion with [`prompts/1b-build-from-template.md`](prompts/1b-build-from-template.md). Prompt 1 builds the same page names in your Notion, so the interview finds everything.
 
 ## Tips
