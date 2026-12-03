@@ -44,7 +44,11 @@ Nothing goes public until the owner approves it.
 
 ## Lists the Marketing Manager works from
 
-- <page>Marketing Signals</page>: the one inbox for things worth marketing.
-- <page>Promotions</page>: every promo you run or approve.
+- Marketing Signals: the one inbox for things worth marketing.
+- Promotions: every promo you run or approve.
 - Seasonal Calendar: busy and slow times and local events. It sits inside Content Topics and Campaign Calendar.
 - Competitor Watch List: competitors to watch. It sits inside Competitors, in the Sales section.
+
+<page>Marketing Signals</page>
+
+<page>Promotions</page>

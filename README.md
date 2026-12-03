@@ -23,7 +23,7 @@ Two prompts that get what's in a business owner's head into Notion, so Claude (a
 
 ## The Notion template
 
-[`notion-template/`](notion-template/) is the full Business Brain as markdown: 39 pages plus 5 small databases, with every callout, heading and "What goes here" line. [`MANIFEST.md`](notion-template/MANIFEST.md) lists the tree. Use it to see the structure without Notion, or to build the brain by hand. Prompt 1 builds the same page names in your Notion, so the interview finds everything.
+[`notion-template/`](notion-template/) is the full Business Brain as markdown: 39 pages plus 5 small databases, with every callout, heading and "What goes here" line. [`MANIFEST.md`](notion-template/MANIFEST.md) lists the tree. Use it to see the structure without Notion, or build the full template in your Notion with [`prompts/1b-build-from-template.md`](prompts/1b-build-from-template.md). Prompt 1 builds the same page names in your Notion, so the interview finds everything.
 
 ## Tips
 

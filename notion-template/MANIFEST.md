@@ -46,3 +46,12 @@ The Business Brain page tree, in order. Pages with no icon have none in the temp
     - Decision Log `owners-office/decision-log.md`
 
 Also inside pages: the Competitor Watch List database is on the Competitors page, and the Seasonal Calendar database is on the Content Topics and Campaign Calendar page.
+
+## Building the databases
+
+- A file marked `<!-- database -->` is an inline Notion database. It goes on its parent page where that page's `<page>` tag for it sits, with the same columns and options as the table header.
+- Its gray intro line becomes the database description. Column notes (Promotions) become the column descriptions.
+- The table's empty row is not a row. SOP Library gets its one SAMPLE row, with the page body the file gives.
+- Competitor Watch List and Seasonal Calendar sit inside their pages: heading, gray line, then the inline database in place of the table.
+
+In all: 39 pages and 5 databases.
