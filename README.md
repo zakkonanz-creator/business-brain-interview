@@ -18,7 +18,7 @@ Two prompts that get what's in a business owner's head into Notion, so Claude (a
 ## Setup (about 5 minutes)
 
 1. In Claude (claude.ai or the desktop app), connect Notion: **Settings → Connectors → Notion**. Give it access to the page or teamspace where the brain should live.
-2. Open a new chat, paste everything inside the box in [`prompts/1-build-the-brain.md`](prompts/1-build-the-brain.md), and send it.
+2. Get the empty brain. Easiest: open the [Business Brain Template](https://snowy-repair-13f.notion.site/Business-Brain-Template-42bb9d16214b818fba7ad3e7ae6daa42), click **Duplicate**, and rename the top page to "Business Brain". Or open a new chat, paste everything inside the box in [`prompts/1-build-the-brain.md`](prompts/1-build-the-brain.md), and send it.
 3. Open another new chat, paste [`prompts/2-brain-interview.md`](prompts/2-brain-interview.md), and answer.
 
 ## The Notion template
