@@ -14,7 +14,7 @@ This is your Business Brain. It holds what your business knows, so every AI agen
 - It is set up by department, the same way your AI team is. <b>Company</b> is read by every AI agent. Each other section is one department, run by one AI agent.
 - Every page is labeled at the top. <b>Needed now</b> pages are what your AI agents read for their day-to-day jobs. <b>Later</b> pages are for future AI agents or for you. Empty Later pages are fine.
 - Fill a section when you set up its AI agent. A good order: Company, Owner's Office, Front Desk and Sales first. Then Marketing. Then Client Success and Billing.
-- Fill each page with the Brain Interview prompt. Paste it into a new Claude chat with Notion connected, then tell Claude the page name, or the section.
+- Fill each page with the [Brain Interview prompt](https://github.com/zakkonanz-creator/business-brain-interview/blob/main/prompts/2-brain-interview.md). Paste it into a new Claude chat with Notion connected, then tell Claude the page name, or the section.
 - Keep the page names as they are. Your AI agents find pages by name. You can drag a page to another section if it fits your business better.
 - Delete every row marked SAMPLE once you've seen how it works.
 </callout>
